@@ -1,0 +1,6 @@
+/.docker
+/.DS_Store
+*/*.DS_Store
+*.bak
+config.bat
+node_modules
